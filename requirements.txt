@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+tiktoken
+streamlit
+pypdf
+wikipedia
+tavily-python
+python-dotenv
+sentence-transformers
